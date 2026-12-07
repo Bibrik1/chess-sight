@@ -1,0 +1,52 @@
+{
+  "board": {
+    "x": 903,
+    "y": 187,
+    "w": 710,
+    "h": 708,
+    "flipped": false,
+    "window_hwnd": 66572,
+    "window_title": "3: Ваш ход - Игра Anon. • lichess.org — Яндекс Браузер",
+    "frame_w": 2560,
+    "frame_h": 1040,
+    "frame_origin": "window",
+    "start_turn": "auto"
+  },
+  "engine": {
+    "path": "C:\\Users\\cortainn\\chess-sight\\bin\\stockfish\\stockfish\\stockfish-windows-x86-64-universal.exe",
+    "depth": 20,
+    "movetime_ms": 1800,
+    "multipv": 3,
+    "threads": 6,
+    "hash_mb": 256,
+    "classify_depth": 11,
+    "pgn_depth": 14,
+    "pgn_movetime_ms": 400
+  },
+  "overlay": {
+    "show_eval_bar": true,
+    "show_arrows": true,
+    "show_history": true,
+    "show_quality": true,
+    "quality_labels": true,
+    "arrow_count": 3,
+    "opacity": 0.94,
+    "panel_side": "auto",
+    "hide_when_inactive": false
+  },
+  "classify": {
+    "excellent": 0.02,
+    "good": 0.05,
+    "inaccuracy": 0.1,
+    "mistake": 0.2,
+    "brilliant": true,
+    "great": true,
+    "book": true,
+    "miss": true,
+    "brilliant_max_loss": 4.0,
+    "brilliant_min_win": 25.0
+  },
+  "capture_fps": 8.0,
+  "auto_flip": true,
+  "version": 3
+}

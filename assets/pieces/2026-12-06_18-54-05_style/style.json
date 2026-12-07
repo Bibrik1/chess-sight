@@ -1,0 +1,38 @@
+{
+  "name": "2026-12-06_18-54-05_style",
+  "created": "2026-12-06 18:55:12",
+  "learned": true,
+  "use_luma": false,
+  "white_rgb": [
+    255,
+    255,
+    255
+  ],
+  "black_rgb": [
+    0,
+    0,
+    0
+  ],
+  "source_images": [
+    "2026-12-06_18-54-05.png"
+  ],
+  "samples": {
+    "wp": 5,
+    "wn": 2,
+    "wb": 10,
+    "wr": 4,
+    "wq": 0,
+    "wk": 3,
+    "bp": 15,
+    "bn": 4,
+    "bb": 6,
+    "br": 4,
+    "bq": 0,
+    "bk": 6
+  },
+  "fallback": [
+    "wq",
+    "bq"
+  ],
+  "notes": "Created by tools/learn_piece_set.py"
+}

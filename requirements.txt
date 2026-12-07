@@ -1,0 +1,5 @@
+numpy>=1.26
+opencv-python>=4.9
+PyQt6>=6.6
+python-chess>=1.999
+windows-capture>=2.0.1

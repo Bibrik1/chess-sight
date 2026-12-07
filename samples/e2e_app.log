@@ -1,0 +1,40 @@
+2026-12-06 18:13:46,880 INFO    chess_sight.engine: starting Stockfish: C:\Users\cortainn\chess-sight\bin\stockfish\stockfish\stockfish-windows-x86-64-universal.exe
+2026-12-06 18:13:47,016 INFO    chess_sight.vision: piece style loaded: neo
+2026-12-06 18:13:47,016 INFO    chess_sight: piece styles: neo
+2026-12-06 18:13:47,129 INFO    chess_sight.engine: Stockfish ready
+2026-12-06 18:13:47,129 INFO    chess_sight: engine ready
+2026-12-06 18:13:47,607 INFO    chess_sight: capture started for hwnd=3473496
+2026-12-06 18:13:48,027 INFO    chess_sight: new position: rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 (Новая партия)
+2026-12-06 18:13:49,079 INFO    chess_sight.book: opening book loaded: 97 lines, 796 positions
+2026-12-06 18:13:49,079 INFO    chess_sight: move detected: e4
+2026-12-06 18:13:49,168 INFO    chess_sight: classified e4: book (Теория, loss=0.7, depth=12)
+2026-12-06 18:13:51,150 INFO    chess_sight: move detected: e5
+2026-12-06 18:13:51,227 INFO    chess_sight: classified e5: book (Теория, loss=0.6, depth=12)
+2026-12-06 18:13:53,399 INFO    chess_sight: move detected: Nf3
+2026-12-06 18:13:53,522 INFO    chess_sight: classified Nf3: book (Теория, loss=0.6, depth=12)
+2026-12-06 18:13:55,654 INFO    chess_sight: move detected: Nc6
+2026-12-06 18:13:55,746 INFO    chess_sight: classified Nc6: book (Теория, loss=1.1, depth=12)
+2026-12-06 18:13:57,797 INFO    chess_sight: move detected: Bb5
+2026-12-06 18:13:57,908 INFO    chess_sight: classified Bb5: book (Теория, loss=2.0, depth=12)
+2026-12-06 18:14:00,036 INFO    chess_sight: move detected: a6
+2026-12-06 18:14:00,146 INFO    chess_sight: classified a6: book (Теория, loss=1.0, depth=12)
+2026-12-06 18:14:02,168 INFO    chess_sight: move detected: Ba4
+2026-12-06 18:14:02,277 INFO    chess_sight: classified Ba4: book (Теория, loss=0.5, depth=12)
+2026-12-06 18:14:04,431 INFO    chess_sight: move detected: Nf6
+2026-12-06 18:14:04,549 INFO    chess_sight: classified Nf6: book (Теория, loss=1.1, depth=12)
+2026-12-06 18:14:06,545 INFO    chess_sight: move detected: O-O
+2026-12-06 18:14:06,655 INFO    chess_sight: classified O-O: book (Теория, loss=0.8, depth=12)
+2026-12-06 18:14:08,917 INFO    chess_sight: move detected: Be7
+2026-12-06 18:14:09,012 INFO    chess_sight: classified Be7: book (Теория, loss=0.0, depth=12)
+2026-12-06 18:14:11,038 INFO    chess_sight: move detected: Re1
+2026-12-06 18:14:11,108 INFO    chess_sight: classified Re1: book (Теория, loss=0.0, depth=12)
+2026-12-06 18:14:13,289 INFO    chess_sight: move detected: b5
+2026-12-06 18:14:13,332 INFO    chess_sight: classified b5: book (Теория, loss=0.4, depth=12)
+2026-12-06 18:14:15,418 INFO    chess_sight: move detected: Bb3
+2026-12-06 18:14:15,506 INFO    chess_sight: classified Bb3: book (Теория, loss=0.4, depth=12)
+2026-12-06 18:14:17,671 INFO    chess_sight: move detected: d6
+2026-12-06 18:14:17,751 INFO    chess_sight: classified d6: book (Теория, loss=0.9, depth=12)
+2026-12-06 18:14:19,915 INFO    chess_sight: move detected: c3
+2026-12-06 18:14:20,075 INFO    chess_sight: classified c3: book (Теория, loss=0.0, depth=12)
+2026-12-06 18:14:22,043 INFO    chess_sight: move detected: O-O
+2026-12-06 18:14:22,153 INFO    chess_sight: classified O-O: book (Теория, loss=0.0, depth=12)

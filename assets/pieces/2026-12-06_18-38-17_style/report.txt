@@ -1,0 +1,21 @@
+Style: 2026-12-06_18-38-17_style
+Images: 6
+Exact labelled pieces: 62
+Fallback: none
+Self-check accuracy: 0.967
+
+Samples:
+  wp: 29
+  wn: 7
+  wb: 7
+  wr: 7
+  wq: 2
+  wk: 6
+  bp: 44
+  bn: 12
+  bb: 15
+  br: 12
+  bq: 6
+  bk: 6
+
+Warnings:
